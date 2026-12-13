@@ -1,0 +1,27 @@
+{
+  "project": "SCORPIOUSv1",
+  "task": "material-category object detection",
+  "class_names": ["plastic", "glass", "metal", "paper_cardboard", "foam"],
+  "class_mapping": {
+    "plastic": [
+      "Other plastic bottle", "Clear plastic bottle", "Plastic bottle cap",
+      "Disposable plastic cup", "Other plastic cup", "Plastic lid", "Other plastic",
+      "Plastic film", "Six pack rings", "Garbage bag", "Other plastic wrapper",
+      "Single-use carrier bag", "Polypropylene bag", "Spread tub", "Tupperware",
+      "Other plastic container", "Plastic glooves", "Plastic utensils", "Plastic straw",
+      "Squeezable tube"
+    ],
+    "glass": ["Glass bottle", "Broken glass", "Glass cup", "Glass jar"],
+    "metal": [
+      "Aluminium foil", "Food Can", "Drink can", "Metal bottle cap",
+      "Metal lid", "Pop tab", "Scrap metal"
+    ],
+    "paper_cardboard": [
+      "Other carton", "Egg carton", "Corrugated carton", "Pizza box",
+      "Magazine paper", "Wrapping paper", "Normal paper", "Paper bag",
+      "Toilet tube", "Paper straw"
+    ],
+    "foam": ["Foam cup", "Foam food container", "Styrofoam piece"]
+  },
+  "mapping_note": "Categories not listed in class_mapping were excluded from the five-class candidate mapping. This file records the candidate mapping shown in the project notebook; it does not independently certify that the mapping was approved or that every listed category occurs in the final processed dataset."
+}

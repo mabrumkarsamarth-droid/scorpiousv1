@@ -1,0 +1,11 @@
+# Copy this file to dataset/data.yaml and set `path` to your prepared YOLO dataset root.
+path: /absolute/path/to/processed_taco_v1
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: plastic
+  1: glass
+  2: metal
+  3: paper_cardboard
+  4: foam

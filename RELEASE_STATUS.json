@@ -1,0 +1,16 @@
+{
+  "release_name": "SCORPIOUSv1 AI source and model package",
+  "status": "review_candidate_not_publication_ready",
+  "primary_model": "models/scorpiousv1.pt",
+  "onnx_model": "models/scorpiousv1.onnx",
+  "validation_gaps": [
+    "PyTorch checkpoint loading and embedded class metadata",
+    "ONNX parsing and runtime inference",
+    "PyTorch-ONNX parity",
+    "independent held-out test metrics",
+    "corrected-box audit discrepancy",
+    "license review"
+  ],
+  "hardware_code_included": false,
+  "dataset_images_included": false
+}
